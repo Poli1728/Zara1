@@ -1,0 +1,9 @@
+.root { -fx-base: #111827; -fx-background: #0b0f17; -fx-text-fill: #e5e7eb; }
+
+.sidebar { -fx-background-color: #111827; }
+
+.content-root { -fx-background-color: #0b0f17; }
+
+.menu-btn:hover { -fx-background-color: rgba(255,255,255,0.06); }
+
+.muted { -fx-text-fill: #9ca3af; }

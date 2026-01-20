@@ -1,0 +1,32 @@
+.root { -fx-font-size: 14px; }
+.title { -fx-font-size: 16px; -fx-font-weight: 700; }
+
+.sidebar {
+  -fx-background-color: -fx-base, #f7f7f8;
+  -fx-background-insets: 0, 0 1 0 0;
+  -fx-padding: 8 10 10 10;
+}
+.sidebar-header {
+  -fx-padding: 6 4 6 4;
+}
+.sidebar-title {
+  -fx-font-weight: 700;
+}
+.menu-btn {
+  -fx-alignment: CENTER_LEFT;
+  -fx-background-radius: 6;
+}
+.menu-btn:hover {
+  -fx-background-color: rgba(0,0,0,0.06);
+}
+
+.content-root {
+  -fx-background-color: white;
+  -fx-padding: 12;
+}
+
+.backdrop {
+  -fx-background-color: rgba(0,0,0,0.35);
+}
+
+.muted { -fx-text-fill: #6b7280; }

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.zara.Controller.DipendentiController">
+
+
+    <top>
+        <HBox spacing="10" style="-fx-background-color: #2c3e50; -fx-padding: 10 10 10 50;">
+            <children>
+                <Label text="Admin - Gestione Dipendenti"
+                       style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+    </top>
+
+
+    <center>
+        <SplitPane dividerPositions="0.55">
+            <items>
+
+
+                <AnchorPane>
+                    <children>
+                        <ScrollPane fitToWidth="true"
+                                    AnchorPane.topAnchor="0.0"
+                                    AnchorPane.bottomAnchor="0.0"
+                                    AnchorPane.leftAnchor="0.0"
+                                    AnchorPane.rightAnchor="0.0">
+                            <content>
+                                <FlowPane fx:id="cardsContainer" hgap="10" vgap="10"
+                                          prefWrapLength="400">
+                                    <padding>
+                                        <Insets top="10" right="10" bottom="10" left="10"/>
+                                    </padding>
+                                </FlowPane>
+                            </content>
+                        </ScrollPane>
+                    </children>
+                </AnchorPane>
+
+
+                <AnchorPane>
+                    <children>
+                        <VBox spacing="10"
+                              AnchorPane.topAnchor="0.0"
+                              AnchorPane.bottomAnchor="0.0"
+                              AnchorPane.leftAnchor="0.0"
+                              AnchorPane.rightAnchor="0.0">
+
+                            <padding>
+                                <Insets top="10" right="10" bottom="10" left="10"/>
+                            </padding>
+
+                            <children>
+                                <Label text="Dettagli dipendente"
+                                       style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+                                <Label text="Nome:"/>
+                                <TextField fx:id="txtName" promptText="Nome dipendente"/>
+
+                                <Label text="Ruolo:"/>
+                                <TextField fx:id="txtRole" promptText="Ruolo (es. Front Office)"/>
+
+                                <Label text="Salario (€):"/>
+                                <TextField fx:id="txtSalary" promptText="Es. 1500.00"/>
+
+                                <Label text="Foto dipendente:"/>
+                                <HBox spacing="10">
+                                    <children>
+                                        <TextField fx:id="txtPhotoUrl"
+                                                   promptText="Path/URL foto"
+                                                   HBox.hgrow="ALWAYS"/>
+                                        <Button text="Carica foto…" onAction="#onUploadPhoto"/>
+                                    </children>
+                                </HBox>
+
+                                <Label text="Anteprima foto:"/>
+                                <ImageView fx:id="previewImage"
+                                           fitWidth="150" fitHeight="150"
+                                           preserveRatio="true"
+                                           style="-fx-border-color: #bdc3c7; -fx-border-width: 1;"/>
+
+                                <VBox spacing="10">
+                                    <children>
+                                        <Button fx:id="btnAdd"
+                                                text="Aggiungi / Aggiorna"
+                                                onAction="#onAddOrUpdate"/>
+                                        <Button fx:id="btnRemove"
+                                                text="Rimuovi selezionato"
+                                                onAction="#onRemove"/>
+                                        <Button fx:id="btnClear"
+                                                text="Pulisci campi"
+                                                onAction="#onClear"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </AnchorPane>
+
+            </items>
+        </SplitPane>
+    </center>
+
+
+    <bottom>
+        <HBox style="-fx-background-color: #ecf0f1; -fx-padding: 5 10 5 10;">
+            <children>
+                <Label fx:id="statusLabel" text="Pronto."/>
+            </children>
+        </HBox>
+    </bottom>
+
+</BorderPane>

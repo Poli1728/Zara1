@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="borderPane" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.zara.Controller.CatalogoController">
+
+
+   <top>
+      <VBox fx:id="toolbarRoot" maxHeight="20.0" prefHeight="20.0" spacing="2.0" BorderPane.alignment="TOP_CENTER">
+         <padding>
+            <Insets bottom="2.0" />
+         </padding>
+
+
+         <HBox alignment="CENTER_LEFT" spacing="8.0">
+            <TextField fx:id="searchField" promptText="Cerca prodotti..." HBox.hgrow="ALWAYS" />
+
+            <ComboBox fx:id="sortCombo" prefWidth="180.0" />
+
+            <ToggleButton fx:id="filterToggle" text="Filtri" />
+         </HBox>
+
+
+      </VBox>
+   </top>
+
+
+   <center>
+      <StackPane fx:id="stackPane" BorderPane.alignment="CENTER">
+         <children>
+            <ScrollPane fx:id="scroller" fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER">
+               <content>
+                  <TilePane fx:id="gridPlaceholder" hgap="16.0" prefColumns="2" vgap="16.0">
+                     <padding>
+                        <Insets bottom="16.0" left="16.0" right="16.0" top="8.0" />
+                     </padding>
+                  </TilePane>
+               </content>
+            </ScrollPane>
+
+
+            <AnchorPane fx:id="filtersOverlay" managed="false" pickOnBounds="false" visible="false" />
+         </children>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+      </StackPane>
+   </center>
+
+   <bottom>
+      <Pagination fx:id="pagination" maxHeight="50.0" maxPageIndicatorCount="5" prefHeight="50.0" prefWidth="800.0" BorderPane.alignment="BOTTOM_CENTER">
+         <padding>
+            <Insets bottom="8.0" top="10.0" />
+         </padding>
+      </Pagination>
+   </bottom>
+
+</BorderPane>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c7fb2970-737f-4f6e-9505-69bae622dc48" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/resources/img/Occhio.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/img/Occhio_chiuso.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/db/zara.db" beforeDir="false" afterPath="$PROJECT_DIR$/db/zara.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/CartController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/CartController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/CatalogoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/CatalogoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/CheckoutDialogController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/CheckoutDialogController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/DipendentiController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/DipendentiController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/MainController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/MainController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/OrdersController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/OrdersController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Controller/ProdottiController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Controller/ProdottiController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/CartItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/CartItem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/CartService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/CartService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/Employee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/EmployeeDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/EmployeeDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/FieldValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/FieldValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/OrderDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/OrderDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/Product.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/Model/UserDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/Model/UserDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zara/SceneHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zara/SceneHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/css/dark.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/css/dark.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/Auth.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/Auth.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/Cart.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/Cart.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/Catalogo.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/Catalogo.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/Dipendenti.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/Dipendenti.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/Orders.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/Orders.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/Prodotti.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/Prodotti.fxml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Poli1728&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Poli1728/Zara.git&quot;,
+    &quot;accountId&quot;: &quot;1e29ea21-4839-4de5-84ed-b3e1dd9ef56c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="38XCIazL6XtJuD4oFFLCW7pjWek" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Zara.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Utente/IdeaProjects/Zara1/src/main/resources/img&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Utente\IdeaProjects\Zara1\src\main\resources\img" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23726.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23726.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c7fb2970-737f-4f6e-9505-69bae622dc48" name="Changes" comment="" />
+      <created>1768936451707</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768936451707</updated>
+      <workItem from="1768936453465" duration="487000" />
+      <workItem from="1768937002005" duration="8087000" />
+      <workItem from="1768947133805" duration="1637000" />
+      <workItem from="1768949453650" duration="63000" />
+      <workItem from="1768951465141" duration="424000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

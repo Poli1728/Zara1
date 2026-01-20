@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.zara.Controller.OrdersController">
+
+    <top>
+        <HBox spacing="12" alignment="CENTER_LEFT" BorderPane.alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="12" right="16" bottom="12" left="16"/>
+            </padding>
+            <children>
+                <Label text="I tuoi ordini"
+                       style="-fx-font-size:18; -fx-font-weight:bold;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Elimina tutti"
+                        onAction="#onDeleteAllOrders"/>
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <ListView fx:id="ordersList">
+            <padding>
+                <Insets top="8" right="12" bottom="12" left="12"/>
+            </padding>
+            <placeholder>
+                <VBox spacing="8" alignment="CENTER">
+                    <children>
+                        <Label text="Ancora nessun ordine"
+                               style="-fx-font-size:14; -fx-text-fill:#777;"/>
+                        <Label text="Acquista dal catalogo per vederlo qui"
+                               style="-fx-text-fill:#a0a0a0;"/>
+                    </children>
+                </VBox>
+            </placeholder>
+        </ListView>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns="http://javafx.com/javafx"
+          xmlns:fx="http://javafx.com/fxml"
+          fx:controller="org.zara.Controller.CheckoutDialogController"
+          hgap="10" vgap="10" styleClass="checkout-dialog">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+    <children>
+        <Label text="Nome completo" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="fullNameField" promptText="Mario Rossi" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Indirizzo" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="addressField" promptText="Via Roma 1, 00100 Roma" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Numero carta" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="cardField" promptText="1111 2222 3333 4444" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Scadenza" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <HBox spacing="8" GridPane.rowIndex="3" GridPane.columnIndex="1">
+            <children>
+                <TextField fx:id="expField" promptText="MM/YY" prefWidth="80"/>
+                <Label text="CVV"/>
+                <PasswordField fx:id="cvvField" promptText="123" prefWidth="80"/>
+            </children>
+        </HBox>
+
+        <Button fx:id="buyBtn" text="Acquista ora"
+                defaultButton="true"
+                maxWidth="Infinity"
+                GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+    </children>
+</GridPane>

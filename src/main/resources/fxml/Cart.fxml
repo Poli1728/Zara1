@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane fx:controller="org.zara.Controller.CartController"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml">
+
+
+    <top>
+        <VBox spacing="8" alignment="CENTER_LEFT" BorderPane.alignment="CENTER">
+            <padding><Insets top="8" right="12" bottom="8" left="12"/></padding>
+
+
+            <Label fx:id="totalLabel" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+
+            <Button fx:id="buyNowBtn" text="Acquista ora" maxWidth="Infinity"
+                    style="-fx-font-size: 14px; -fx-padding: 8 16 8 16;"/>
+        </VBox>
+    </top>
+
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+            <content>
+                <VBox fx:id="cartList" spacing="10" fillWidth="true">
+                    <padding><Insets top="8" right="12" bottom="12" left="12"/></padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.zara.Controller.MainController">
+   <children>
+      <HBox fx:id="root_hbox" layoutX="10.0" layoutY="10.0">
+         <children>
+            <VBox fx:id="menu_box" alignment="TOP_CENTER" prefHeight="398.0" prefWidth="116.0">
+               <children>
+                  <ImageView id="img_logo_menu" fx:id="logo_imageView" fitHeight="80.0" fitWidth="91.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/logo_lighttheme.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <AnchorPane fx:id="anchor_views" layoutX="145.0" prefHeight="400.0" prefWidth="455.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <padding>
+            <Insets bottom="8.0" left="8.0" right="8.0" top="8.0" />
+         </padding></AnchorPane>
+   </children>
+</AnchorPane>

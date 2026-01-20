@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.zara.Controller.AuthController">
+
+    <center>
+        <VBox spacing="14"
+              maxWidth="360"
+              BorderPane.alignment="CENTER">
+
+            <padding>
+                <Insets top="24" right="24" bottom="24" left="24"/>
+            </padding>
+
+            <Label text="ZARA - Accesso"
+                   style="-fx-font-size:22px; -fx-font-weight:bold;"/>
+
+            <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE">
+                <tabs>
+
+                    <Tab text="Accedi">
+                        <content>
+                            <VBox spacing="10">
+                                <padding>
+                                    <Insets top="12" right="12" bottom="12" left="12"/>
+                                </padding>
+
+                                <TextField fx:id="loginUsername"
+                                           promptText="Username"/>
+
+                                <HBox spacing="8" alignment="CENTER_LEFT">
+                                    <StackPane HBox.hgrow="ALWAYS">
+                                        <PasswordField fx:id="loginPassword"
+                                                       promptText="Password"/>
+                                        <TextField fx:id="loginPasswordVisible"
+                                                   promptText="Password"
+                                                   visible="false"
+                                                   managed="false"/>
+                                    </StackPane>
+
+                                    <ImageView fx:id="eyeIcon"
+                                               fitWidth="22"
+                                               fitHeight="22"
+                                               preserveRatio="true"
+                                               pickOnBounds="true"
+                                               onMouseClicked="#togglePassword"/>
+                                </HBox>
+
+                                <Button fx:id="loginBtn"
+                                        text="Accedi"
+                                        onAction="#onLogin"/>
+                            </VBox>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Registrati">
+                        <content>
+                            <VBox spacing="10">
+                                <padding>
+                                    <Insets top="12" right="12" bottom="12" left="12"/>
+                                </padding>
+
+                                <TextField fx:id="regFullName"
+                                           promptText="Nome completo"/>
+
+                                <TextField fx:id="regEmail"
+                                           promptText="Email"/>
+
+                                <TextField fx:id="regUsername"
+                                           promptText="Username"/>
+
+                                <PasswordField fx:id="regPassword"
+                                               promptText="Password"/>
+
+                                <Button fx:id="registerBtn"
+                                        text="Registrati"
+                                        onAction="#onRegister"/>
+                            </VBox>
+                        </content>
+                    </Tab>
+
+                </tabs>
+            </TabPane>
+
+            <Label fx:id="statusLabel"
+                   wrapText="true"
+                   style="-fx-text-fill:#b00020;"/>
+        </VBox>
+    </center>
+</BorderPane>

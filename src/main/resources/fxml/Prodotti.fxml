@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.zara.Controller.ProdottiController">
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+            <content>
+                <VBox spacing="16">
+                    <padding>
+                        <Insets top="16" right="16" bottom="16" left="16"/>
+                    </padding>
+
+
+                    <VBox spacing="12"
+                          style="-fx-background-color: white; -fx-background-radius: 10; -fx-border-color: #e0e0e0; -fx-border-radius: 10; -fx-padding: 14;">
+
+                        <Label text="Aggiungi / Aggiorna prodotto"
+                               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+                        <GridPane hgap="12" vgap="12">
+                            <columnConstraints>
+                                <ColumnConstraints prefWidth="110"/>
+                                <ColumnConstraints hgrow="ALWAYS"/>
+                            </columnConstraints>
+
+                            <Label text="ID:" GridPane.rowIndex="0" GridPane.columnIndex="0" visible="false"/>
+                            <TextField fx:id="txtId" editable="false" promptText="automatico - non modificabile"
+                                       GridPane.rowIndex="0" GridPane.columnIndex="1" visible="false+"/>
+
+                            <Label text="Nome:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtName" promptText="Nome prodotto"
+                                       GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                            <Label text="Prezzo:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPrice" promptText="es. 29.99"
+                                       GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                            <Label text="Disponibilità:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                            <Spinner fx:id="spnStock"
+                                     GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                            <Label text="Descrizione:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                            <TextArea fx:id="txtDescription" promptText="Descrizione" prefRowCount="4"
+                                      GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                        </GridPane>
+
+                        <Separator/>
+
+
+                        <FlowPane hgap="16" vgap="16" prefWrapLength="900">
+
+
+                            <VBox spacing="8" prefWidth="420"
+                                  style="-fx-background-color: #fafafa; -fx-background-radius: 8; -fx-padding: 12; -fx-border-color: #eeeeee; -fx-border-radius: 8;">
+                                <Label text="Categorie (separate da virgola in DB):"
+                                       style="-fx-font-weight: bold;"/>
+
+                                <HBox spacing="8">
+                                    <TextField fx:id="txtNewCategory" promptText="Categoria..."/>
+                                </HBox>
+                            </VBox>
+
+
+                            <VBox spacing="8" prefWidth="420"
+                                  style="-fx-background-color: #fafafa; -fx-background-radius: 8; -fx-padding: 12; -fx-border-color: #eeeeee; -fx-border-radius: 8;">
+                                <Label text="Immagine:" style="-fx-font-weight: bold;"/>
+
+                                <HBox spacing="10">
+                                    <Button text="Carica immagine" onAction="#onUploadImage"/>
+                                    <Button text="Rimuovi" onAction="#onClearImage"/>
+                                </HBox>
+
+                                <ImageView fx:id="imgPreview"
+                                           fitWidth="220" fitHeight="220"
+                                           preserveRatio="true"/>
+                            </VBox>
+
+                        </FlowPane>
+
+                        <Separator/>
+
+                        <HBox spacing="10">
+                            <Button fx:id="btnSave" text="Salva / Aggiorna" onAction="#onSave"/>
+                            <Button text="Nuovo" onAction="#onClearForm"/>
+                            <Button fx:id="btnDelete" text="Elimina" onAction="#onDelete"/>
+                        </HBox>
+
+                        <Label fx:id="lblStatus" text="" wrapText="true" style="-fx-text-fill: #b00020;"/>
+                    </VBox>
+
+
+                    <VBox spacing="10"
+                          style="-fx-background-color: white; -fx-background-radius: 10; -fx-border-color: #e0e0e0; -fx-border-radius: 10; -fx-padding: 14;">
+                        <Label text="Tutti i prodotti"
+                               style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+                        <TableView fx:id="tblProducts" prefHeight="520">
+                            <columns>
+                                <TableColumn fx:id="colId" text="ID" prefWidth="70"/>
+                                <TableColumn fx:id="colName" text="Nome" prefWidth="260"/>
+                                <TableColumn fx:id="colPrice" text="Prezzo" prefWidth="110"/>
+                                <TableColumn fx:id="colStock" text="Q.tà" prefWidth="90"/>
+                                <TableColumn fx:id="colCategories" text="Categorie" prefWidth="360"/>
+                            </columns>
+                        </TableView>
+                    </VBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>
